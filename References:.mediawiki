@@ -1,0 +1,2 @@
+
+[1] Grewal, M. S., & Andrews, A. P. (2015). Kalman filtering theory and practice with MATLAB Mohinder S. Grewal ; Angus P. Andrews. John Wiley & Sons.
